@@ -1969,17 +1969,6 @@
     "completed": true
   },
   {
-    "id": "401873096",
-    "week": 13,
-    "seasonType": 2,
-    "date": "2026-12-04T01:15Z",
-    "homeTeamId": "14",
-    "awayTeamId": "12",
-    "homeScore": 10,
-    "awayScore": 17,
-    "completed": true
-  },
-  {
     "id": "401873098",
     "week": 13,
     "seasonType": 2,
@@ -2110,6 +2099,17 @@
     "homeScore": null,
     "awayScore": null,
     "completed": false
+  },
+  {
+    "id": "401873096",
+    "week": 13,
+    "seasonType": 2,
+    "date": "2026-12-04T01:15Z",
+    "homeTeamId": "14",
+    "awayTeamId": "12",
+    "homeScore": 10,
+    "awayScore": 17,
+    "completed": true
   },
   {
     "id": "401873108",
