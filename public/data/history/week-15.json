@@ -1,0 +1,102 @@
+{
+  "week": 15,
+  "generatedAt": "2026-12-22T17:27:57.887Z",
+  "teamOdds": {
+    "1": {
+      "playoffPct": 0
+    },
+    "2": {
+      "playoffPct": 100
+    },
+    "3": {
+      "playoffPct": 99.26666666666667
+    },
+    "4": {
+      "playoffPct": 90.56666666666666
+    },
+    "5": {
+      "playoffPct": 40.36666666666667
+    },
+    "6": {
+      "playoffPct": 0
+    },
+    "7": {
+      "playoffPct": 100
+    },
+    "8": {
+      "playoffPct": 99.43333333333332
+    },
+    "9": {
+      "playoffPct": 13.633333333333333
+    },
+    "10": {
+      "playoffPct": 0
+    },
+    "11": {
+      "playoffPct": 0
+    },
+    "12": {
+      "playoffPct": 95.86666666666666
+    },
+    "13": {
+      "playoffPct": 0
+    },
+    "14": {
+      "playoffPct": 21.5
+    },
+    "15": {
+      "playoffPct": 0
+    },
+    "16": {
+      "playoffPct": 98.9
+    },
+    "17": {
+      "playoffPct": 86.46666666666667
+    },
+    "18": {
+      "playoffPct": 0
+    },
+    "19": {
+      "playoffPct": 95
+    },
+    "20": {
+      "playoffPct": 0
+    },
+    "21": {
+      "playoffPct": 0
+    },
+    "22": {
+      "playoffPct": 0
+    },
+    "23": {
+      "playoffPct": 86.73333333333333
+    },
+    "24": {
+      "playoffPct": 0
+    },
+    "25": {
+      "playoffPct": 100
+    },
+    "26": {
+      "playoffPct": 67.26666666666667
+    },
+    "27": {
+      "playoffPct": 0
+    },
+    "28": {
+      "playoffPct": 5
+    },
+    "29": {
+      "playoffPct": 100
+    },
+    "30": {
+      "playoffPct": 100
+    },
+    "33": {
+      "playoffPct": 0
+    },
+    "34": {
+      "playoffPct": 0
+    }
+  }
+}
