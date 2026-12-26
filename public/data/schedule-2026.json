@@ -2464,50 +2464,6 @@
     "completed": true
   },
   {
-    "id": "401873141",
-    "week": 16,
-    "seasonType": 2,
-    "date": "2026-12-25T18:00Z",
-    "homeTeamId": "3",
-    "awayTeamId": "9",
-    "homeScore": null,
-    "awayScore": null,
-    "completed": false
-  },
-  {
-    "id": "401873142",
-    "week": 16,
-    "seasonType": 2,
-    "date": "2026-12-25T21:30Z",
-    "homeTeamId": "7",
-    "awayTeamId": "2",
-    "homeScore": null,
-    "awayScore": null,
-    "completed": false
-  },
-  {
-    "id": "401873143",
-    "week": 16,
-    "seasonType": 2,
-    "date": "2026-12-26T01:15Z",
-    "homeTeamId": "26",
-    "awayTeamId": "14",
-    "homeScore": null,
-    "awayScore": null,
-    "completed": false
-  },
-  {
-    "id": "401873140",
-    "week": 16,
-    "seasonType": 2,
-    "date": "2026-12-25T01:15Z",
-    "homeTeamId": "21",
-    "awayTeamId": "34",
-    "homeScore": 13,
-    "awayScore": 17,
-    "completed": true
-  },
-  {
     "id": "401873145",
     "week": 16,
     "seasonType": 2,
@@ -2528,6 +2484,50 @@
     "homeScore": null,
     "awayScore": null,
     "completed": false
+  },
+  {
+    "id": "401873140",
+    "week": 16,
+    "seasonType": 2,
+    "date": "2026-12-25T01:15Z",
+    "homeTeamId": "21",
+    "awayTeamId": "34",
+    "homeScore": 13,
+    "awayScore": 17,
+    "completed": true
+  },
+  {
+    "id": "401873141",
+    "week": 16,
+    "seasonType": 2,
+    "date": "2026-12-25T18:00Z",
+    "homeTeamId": "3",
+    "awayTeamId": "9",
+    "homeScore": 21,
+    "awayScore": 19,
+    "completed": true
+  },
+  {
+    "id": "401873142",
+    "week": 16,
+    "seasonType": 2,
+    "date": "2026-12-25T21:30Z",
+    "homeTeamId": "7",
+    "awayTeamId": "2",
+    "homeScore": 20,
+    "awayScore": 24,
+    "completed": true
+  },
+  {
+    "id": "401873143",
+    "week": 16,
+    "seasonType": 2,
+    "date": "2026-12-26T01:15Z",
+    "homeTeamId": "26",
+    "awayTeamId": "14",
+    "homeScore": 20,
+    "awayScore": 13,
+    "completed": true
   },
   {
     "id": "401873146",
